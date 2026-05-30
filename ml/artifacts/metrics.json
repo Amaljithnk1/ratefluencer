@@ -1,0 +1,77 @@
+{
+  "campaign_success": {
+    "model": "GradientBoostingClassifier",
+    "test_roc_auc": 0.8244,
+    "cv_roc_auc_mean": 0.8358,
+    "cv_roc_auc_std": 0.0093,
+    "test_accuracy": 0.7667,
+    "test_f1": 0.8272,
+    "test_precision": 0.8063,
+    "test_recall": 0.8492,
+    "confusion_matrix": [
+      [
+        250,
+        161
+      ],
+      [
+        119,
+        670
+      ]
+    ],
+    "base_rate": 0.6572,
+    "n_train": 4800,
+    "n_test": 1200,
+    "top_features": [
+      {
+        "feature": "engagement_rate",
+        "importance": 0.1173
+      },
+      {
+        "feature": "audience_quality",
+        "importance": 0.0815
+      },
+      {
+        "feature": "spike_score",
+        "importance": 0.0218
+      },
+      {
+        "feature": "comment_rate",
+        "importance": 0.0186
+      },
+      {
+        "feature": "avg_views",
+        "importance": 0.0109
+      },
+      {
+        "feature": "consistency",
+        "importance": 0.0066
+      },
+      {
+        "feature": "following",
+        "importance": 0.0055
+      },
+      {
+        "feature": "avg_likes",
+        "importance": 0.0048
+      },
+      {
+        "feature": "ff_ratio",
+        "importance": 0.0035
+      },
+      {
+        "feature": "share_rate",
+        "importance": 0.002
+      }
+    ]
+  },
+  "authenticity": {
+    "model": "RandomForestRegressor",
+    "test_r2": 0.4961,
+    "test_mae": 12.6424
+  },
+  "growth": {
+    "model": "GradientBoostingRegressor",
+    "test_r2": 0.6204,
+    "test_mae": 7.8259
+  }
+}

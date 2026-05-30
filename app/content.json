@@ -1,0 +1,258 @@
+{
+  "trends": [
+    {
+      "topic": "Vibe coding with AI",
+      "domain": "Technology",
+      "growth_velocity": 0.95,
+      "search_interest": 0.9,
+      "novelty": 0.78,
+      "engagement_potential": 0.88,
+      "audience_relevance": 1.0,
+      "trend_score": 90.9
+    },
+    {
+      "topic": "AI agents replacing SaaS dashboards",
+      "domain": "AI",
+      "growth_velocity": 0.92,
+      "search_interest": 0.88,
+      "novelty": 0.85,
+      "engagement_potential": 0.89,
+      "audience_relevance": 1.0,
+      "trend_score": 90.8
+    },
+    {
+      "topic": "Prompt engineering is dead, context engineering is in",
+      "domain": "AI",
+      "growth_velocity": 0.88,
+      "search_interest": 0.64,
+      "novelty": 0.9,
+      "engagement_potential": 0.89,
+      "audience_relevance": 1.0,
+      "trend_score": 85.0
+    },
+    {
+      "topic": "Small language models on-device",
+      "domain": "AI",
+      "growth_velocity": 0.81,
+      "search_interest": 0.7,
+      "novelty": 0.8,
+      "engagement_potential": 0.81,
+      "audience_relevance": 1.0,
+      "trend_score": 81.2
+    },
+    {
+      "topic": "Solopreneurs hitting $1M with AI",
+      "domain": "Business",
+      "growth_velocity": 0.87,
+      "search_interest": 0.82,
+      "novelty": 0.7,
+      "engagement_potential": 0.8,
+      "audience_relevance": 0.7,
+      "trend_score": 79.6
+    },
+    {
+      "topic": "The 4-hour AI content factory",
+      "domain": "Creator Economy",
+      "growth_velocity": 0.9,
+      "search_interest": 0.74,
+      "novelty": 0.75,
+      "engagement_potential": 0.84,
+      "audience_relevance": 0.6,
+      "trend_score": 78.7
+    }
+  ],
+  "packages": [
+    {
+      "trend": {
+        "topic": "Vibe coding with AI",
+        "domain": "Technology",
+        "trend_score": 90.9
+      },
+      "reel": {
+        "topic": "Vibe coding with AI",
+        "script": "\ud83c\udfac REEL SCRIPT \u2014 \"Vibe coding with AI\"  (\u224835s)\n\n[0:00] HOOK\nStop scrolling. vibe coding with ai is about to change everything.\n\n[0:04] STORY\nThree months ago this was a niche idea. Today it's reshaping how creators\nand brands operate. Here's why it matters for *you*.\n\n[0:12] KEY INSIGHTS\n1\ufe0f\u20e3 The shift: Vibe coding with AI is moving from hype to default workflow.\n2\ufe0f\u20e3 The edge: early movers capture outsized reach and trust.\n3\ufe0f\u20e3 The play: pair it with consistent posting and authentic engagement.\n\n[0:28] CALL-TO-ACTION\nFollow for the part 2 \u2014 it gets wild.\n\n\ud83c\udf99\ufe0f Voiceover tone: confident, fast-paced.\n\ud83c\udf9e\ufe0f B-roll: screen-recordings + dynamic captions, 1 cut every 2-3s.\n\ud83c\udfb5 Audio: trending upbeat track, beat-synced cuts.",
+        "virality": {
+          "virality_score": 86.8,
+          "expected_views": 416759,
+          "expected_likes": 19191,
+          "expected_shares": 4142,
+          "expected_saves": 3123,
+          "confidence": "high"
+        }
+      },
+      "linkedin": {
+        "post": "Everyone's sleeping on Vibe coding with AI. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47",
+        "hashtags": [
+          "#Tech",
+          "#Innovation",
+          "#TechTrends",
+          "#Coding",
+          "#LinkedIn",
+          "#ThoughtLeadership",
+          "#CareerGrowth"
+        ],
+        "ready_to_publish": "Everyone's sleeping on Vibe coding with AI. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47\n\n#Tech #Innovation #TechTrends #Coding #LinkedIn #ThoughtLeadership #CareerGrowth"
+      },
+      "instagram": {
+        "caption": "This is your sign to pay attention to vibe coding with ai \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25",
+        "hashtags": [
+          "#Tech",
+          "#Innovation",
+          "#TechTrends",
+          "#Coding",
+          "#viral",
+          "#reels",
+          "#trending",
+          "#explore",
+          "#fyp"
+        ],
+        "ready_to_publish": "This is your sign to pay attention to vibe coding with ai \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25\n\n#Tech #Innovation #TechTrends #Coding #viral #reels #trending #explore #fyp"
+      },
+      "optimisation_passes": 0
+    },
+    {
+      "trend": {
+        "topic": "AI agents replacing SaaS dashboards",
+        "domain": "AI",
+        "trend_score": 90.8
+      },
+      "reel": {
+        "topic": "AI agents replacing SaaS dashboards",
+        "script": "\ud83c\udfac REEL SCRIPT \u2014 \"AI agents replacing SaaS dashboards\"  (\u224835s)\n\n[0:00] HOOK\nNobody is talking about this: ai agents replacing saas dashboards.\n\n[0:04] STORY\nThree months ago this was a niche idea. Today it's reshaping how creators\nand brands operate. Here's why it matters for *you*.\n\n[0:12] KEY INSIGHTS\n1\ufe0f\u20e3 The shift: AI agents replacing SaaS dashboards is moving from hype to default workflow.\n2\ufe0f\u20e3 The edge: early movers capture outsized reach and trust.\n3\ufe0f\u20e3 The play: pair it with consistent posting and authentic engagement.\n\n[0:28] CALL-TO-ACTION\nFollow for the part 2 \u2014 it gets wild.\n\n\ud83c\udf99\ufe0f Voiceover tone: confident, fast-paced.\n\ud83c\udf9e\ufe0f B-roll: screen-recordings + dynamic captions, 1 cut every 2-3s.\n\ud83c\udfb5 Audio: trending upbeat track, beat-synced cuts.",
+        "virality": {
+          "virality_score": 86.8,
+          "expected_views": 423962,
+          "expected_likes": 25531,
+          "expected_shares": 1789,
+          "expected_saves": 3721,
+          "confidence": "high"
+        }
+      },
+      "linkedin": {
+        "post": "Everyone's sleeping on AI agents replacing SaaS dashboards. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#LinkedIn",
+          "#ThoughtLeadership",
+          "#CareerGrowth"
+        ],
+        "ready_to_publish": "Everyone's sleeping on AI agents replacing SaaS dashboards. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #LinkedIn #ThoughtLeadership #CareerGrowth"
+      },
+      "instagram": {
+        "caption": "This is your sign to pay attention to ai agents replacing saas dashboards \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#viral",
+          "#reels",
+          "#trending",
+          "#explore",
+          "#fyp"
+        ],
+        "ready_to_publish": "This is your sign to pay attention to ai agents replacing saas dashboards \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #viral #reels #trending #explore #fyp"
+      },
+      "optimisation_passes": 0
+    },
+    {
+      "trend": {
+        "topic": "Prompt engineering is dead, context engineering is in",
+        "domain": "AI",
+        "trend_score": 85.0
+      },
+      "reel": {
+        "topic": "Prompt engineering is dead, context engineering is in",
+        "script": "\ud83c\udfac REEL SCRIPT \u2014 \"Prompt engineering is dead, context engineering is in\"  (\u224835s)\n\n[0:00] HOOK\nI was wrong about prompt engineering is dead, context engineering is in. Here's what changed my mind.\n\n[0:04] STORY\nThree months ago this was a niche idea. Today it's reshaping how creators\nand brands operate. Here's why it matters for *you*.\n\n[0:12] KEY INSIGHTS\n1\ufe0f\u20e3 The shift: Prompt engineering is dead, context engineering is in is moving from hype to default workflow.\n2\ufe0f\u20e3 The edge: early movers capture outsized reach and trust.\n3\ufe0f\u20e3 The play: pair it with consistent posting and authentic engagement.\n\n[0:28] CALL-TO-ACTION\nComment 'AI' and I'll send you the full breakdown.\n\n\ud83c\udf99\ufe0f Voiceover tone: confident, fast-paced.\n\ud83c\udf9e\ufe0f B-roll: screen-recordings + dynamic captions, 1 cut every 2-3s.\n\ud83c\udfb5 Audio: trending upbeat track, beat-synced cuts.",
+        "virality": {
+          "virality_score": 81.9,
+          "expected_views": 678930,
+          "expected_likes": 19819,
+          "expected_shares": 2936,
+          "expected_saves": 5638,
+          "confidence": "high"
+        }
+      },
+      "linkedin": {
+        "post": "Everyone's sleeping on Prompt engineering is dead, context engineering is in. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#LinkedIn",
+          "#ThoughtLeadership",
+          "#CareerGrowth"
+        ],
+        "ready_to_publish": "Everyone's sleeping on Prompt engineering is dead, context engineering is in. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #LinkedIn #ThoughtLeadership #CareerGrowth"
+      },
+      "instagram": {
+        "caption": "This is your sign to pay attention to prompt engineering is dead, context engineering is in \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#viral",
+          "#reels",
+          "#trending",
+          "#explore",
+          "#fyp"
+        ],
+        "ready_to_publish": "This is your sign to pay attention to prompt engineering is dead, context engineering is in \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #viral #reels #trending #explore #fyp"
+      },
+      "optimisation_passes": 0
+    },
+    {
+      "trend": {
+        "topic": "Small language models on-device",
+        "domain": "AI",
+        "trend_score": 81.2
+      },
+      "reel": {
+        "topic": "Small language models on-device",
+        "script": "\ud83c\udfac REEL SCRIPT \u2014 \"Small language models on-device\"  (\u224835s)\n\n[0:00] HOOK\nI was wrong about small language models on-device. Here's what changed my mind.\n\n[0:04] STORY\nThree months ago this was a niche idea. Today it's reshaping how creators\nand brands operate. Here's why it matters for *you*.\n\n[0:12] KEY INSIGHTS\n1\ufe0f\u20e3 The shift: Small language models on-device is moving from hype to default workflow.\n2\ufe0f\u20e3 The edge: early movers capture outsized reach and trust.\n3\ufe0f\u20e3 The play: pair it with consistent posting and authentic engagement.\n\n[0:28] CALL-TO-ACTION\nSave this before it's gone. Share with someone who needs it.\n\n\ud83c\udf99\ufe0f Voiceover tone: confident, fast-paced.\n\ud83c\udf9e\ufe0f B-roll: screen-recordings + dynamic captions, 1 cut every 2-3s.\n\ud83c\udfb5 Audio: trending upbeat track, beat-synced cuts.",
+        "virality": {
+          "virality_score": 79.9,
+          "expected_views": 565531,
+          "expected_likes": 14628,
+          "expected_shares": 1923,
+          "expected_saves": 7008,
+          "confidence": "high"
+        }
+      },
+      "linkedin": {
+        "post": "Everyone's sleeping on Small language models on-device. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#LinkedIn",
+          "#ThoughtLeadership",
+          "#CareerGrowth"
+        ],
+        "ready_to_publish": "Everyone's sleeping on Small language models on-device. Big mistake. \ud83d\udc47\n\nI spent the last month going deep on this. Three things stood out:\n\n\u2192 It's not a fad. The adoption curve looks exactly like the early\n  smartphone shift \u2014 quiet, then everywhere.\n\u2192 The winners aren't the biggest accounts. They're the most *consistent*\n  and *authentic* ones. Reach follows trust, not the other way around.\n\u2192 The tooling finally caught up. What took a team last year takes one\n  person a weekend now.\n\nIf you're building or creating in 2026, this is your unfair advantage.\n\nWhat's your take \u2014 hype or here to stay? \ud83d\udc47\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #LinkedIn #ThoughtLeadership #CareerGrowth"
+      },
+      "instagram": {
+        "caption": "This is your sign to pay attention to small language models on-device \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25",
+        "hashtags": [
+          "#AI",
+          "#ArtificialIntelligence",
+          "#MachineLearning",
+          "#FutureOfWork",
+          "#viral",
+          "#reels",
+          "#trending",
+          "#explore",
+          "#fyp"
+        ],
+        "ready_to_publish": "This is your sign to pay attention to small language models on-device \ud83d\ude80\n\nSave this so you don't forget \ud83d\udccc and send it to a friend who needs to see it \ud83d\udc47\n\nFollow @ratefluencer for daily drops \ud83d\udd25\n\n#AI #ArtificialIntelligence #MachineLearning #FutureOfWork #viral #reels #trending #explore #fyp"
+      },
+      "optimisation_passes": 0
+    }
+  ]
+}

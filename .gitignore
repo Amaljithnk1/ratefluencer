@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Trained artifacts & generated data are reproducible via `bash run.sh`.
+# Keep them out of git if you prefer a lean repo (comment out to commit them):
+# ml/artifacts/
+# data/influencers.csv

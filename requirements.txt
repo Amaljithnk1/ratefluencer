@@ -1,0 +1,16 @@
+# Ratefluencer AI — dependencies
+# Core ML / data
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+joblib>=1.3
+matplotlib>=3.7
+
+# API service (Track deliverable: API Service)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.0
+
+# Optional: real-LLM content generation (works WITHOUT it via offline templates)
+# openai>=1.0

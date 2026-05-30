@@ -1,0 +1,8 @@
+{
+  "model": "GradientBoostingRegressor",
+  "test_r2": 0.8714,
+  "cv_r2_mean": 0.8729,
+  "cv_r2_std": 0.0054,
+  "test_mae": 7.081,
+  "n": 8000
+}

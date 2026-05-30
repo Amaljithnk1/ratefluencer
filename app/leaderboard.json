@@ -1,0 +1,412 @@
+[
+  {
+    "handle": "@viralvani",
+    "category": "Gaming",
+    "tier": "nano",
+    "followers": 4284,
+    "engagement_rate_pct": 13.25,
+    "ratefluencer_score": 85.9,
+    "campaign_success_prob": 96.0,
+    "authenticity_score": 82.2,
+    "growth_score": 62.6,
+    "best_brand": "RaidByte Gaming",
+    "verdict": "\ud83d\udfe2 Elite \u2014 prioritise for premium campaigns",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 1
+  },
+  {
+    "handle": "@saassam",
+    "category": "Tech",
+    "tier": "nano",
+    "followers": 9229,
+    "engagement_rate_pct": 14.25,
+    "ratefluencer_score": 84.5,
+    "campaign_success_prob": 96.4,
+    "authenticity_score": 78.3,
+    "growth_score": 59.6,
+    "best_brand": "NovaTech Devices",
+    "verdict": "\ud83d\udfe2 Elite \u2014 prioritise for premium campaigns",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 2
+  },
+  {
+    "handle": "@learnleo",
+    "category": "Fashion",
+    "tier": "nano",
+    "followers": 6725,
+    "engagement_rate_pct": 12.59,
+    "ratefluencer_score": 84.5,
+    "campaign_success_prob": 96.4,
+    "authenticity_score": 80.9,
+    "growth_score": 56.3,
+    "best_brand": "Threadline Apparel",
+    "verdict": "\ud83d\udfe2 Elite \u2014 prioritise for premium campaigns",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 3
+  },
+  {
+    "handle": "@reelraj",
+    "category": "Education",
+    "tier": "nano",
+    "followers": 1352,
+    "engagement_rate_pct": 12.08,
+    "ratefluencer_score": 80.6,
+    "campaign_success_prob": 95.0,
+    "authenticity_score": 76.0,
+    "growth_score": 46.9,
+    "best_brand": "MindSpark EdTech",
+    "verdict": "\ud83d\udfe2 Elite \u2014 prioritise for premium campaigns",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 4
+  },
+  {
+    "handle": "@cryptokiran",
+    "category": "Travel",
+    "tier": "micro",
+    "followers": 42031,
+    "engagement_rate_pct": 10.07,
+    "ratefluencer_score": 76.6,
+    "campaign_success_prob": 91.9,
+    "authenticity_score": 77.1,
+    "growth_score": 33.9,
+    "best_brand": "Wander Co",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 5
+  },
+  {
+    "handle": "@techtanvi",
+    "category": "Beauty",
+    "tier": "micro",
+    "followers": 44834,
+    "engagement_rate_pct": 9.51,
+    "ratefluencer_score": 75.7,
+    "campaign_success_prob": 86.9,
+    "authenticity_score": 79.5,
+    "growth_score": 40.0,
+    "best_brand": "GlowLab Beauty",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 6
+  },
+  {
+    "handle": "@deepdivedev",
+    "category": "Travel",
+    "tier": "nano",
+    "followers": 1239,
+    "engagement_rate_pct": 12.53,
+    "ratefluencer_score": 71.4,
+    "campaign_success_prob": 90.8,
+    "authenticity_score": 52.7,
+    "growth_score": 41.3,
+    "best_brand": "Wander Co",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 7
+  },
+  {
+    "handle": "@chefchaya",
+    "category": "Beauty",
+    "tier": "micro",
+    "followers": 46287,
+    "engagement_rate_pct": 11.28,
+    "ratefluencer_score": 70.3,
+    "campaign_success_prob": 83.2,
+    "authenticity_score": 68.0,
+    "growth_score": 37.6,
+    "best_brand": "GlowLab Beauty",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "Suspicious engagement spikes detected"
+    ],
+    "rank": 8
+  },
+  {
+    "handle": "@aimaxwell",
+    "category": "Food",
+    "tier": "mid",
+    "followers": 181887,
+    "engagement_rate_pct": 3.96,
+    "ratefluencer_score": 68.6,
+    "campaign_success_prob": 79.0,
+    "authenticity_score": 80.1,
+    "growth_score": 25.7,
+    "best_brand": "Forkful Foods",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 9
+  },
+  {
+    "handle": "@startupsoph",
+    "category": "Gaming",
+    "tier": "micro",
+    "followers": 52805,
+    "engagement_rate_pct": 10.75,
+    "ratefluencer_score": 67.5,
+    "campaign_success_prob": 85.2,
+    "authenticity_score": 59.7,
+    "growth_score": 28.4,
+    "best_brand": "RaidByte Gaming",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 10
+  },
+  {
+    "handle": "@wanderwill",
+    "category": "Finance",
+    "tier": "macro",
+    "followers": 624016,
+    "engagement_rate_pct": 5.5,
+    "ratefluencer_score": 65.8,
+    "campaign_success_prob": 79.6,
+    "authenticity_score": 67.8,
+    "growth_score": 25.4,
+    "best_brand": "QuantLedger Finance",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 11
+  },
+  {
+    "handle": "@pixelpriya",
+    "category": "Fitness",
+    "tier": "macro",
+    "followers": 650565,
+    "engagement_rate_pct": 4.44,
+    "ratefluencer_score": 65.8,
+    "campaign_success_prob": 78.9,
+    "authenticity_score": 74.1,
+    "growth_score": 19.7,
+    "best_brand": "PulseFit Nutrition",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 12
+  },
+  {
+    "handle": "@codecat",
+    "category": "Beauty",
+    "tier": "micro",
+    "followers": 55120,
+    "engagement_rate_pct": 8.27,
+    "ratefluencer_score": 65.7,
+    "campaign_success_prob": 71.7,
+    "authenticity_score": 72.3,
+    "growth_score": 40.8,
+    "best_brand": "GlowLab Beauty",
+    "verdict": "\ud83d\udfe2 Strong \u2014 great ROI potential",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 13
+  },
+  {
+    "handle": "@aiavni",
+    "category": "Travel",
+    "tier": "mid",
+    "followers": 231884,
+    "engagement_rate_pct": 4.94,
+    "ratefluencer_score": 64.0,
+    "campaign_success_prob": 67.9,
+    "authenticity_score": 87.8,
+    "growth_score": 23.8,
+    "best_brand": "Wander Co",
+    "verdict": "\ud83d\udfe1 Moderate \u2014 fit-dependent",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 14
+  },
+  {
+    "handle": "@stylestar",
+    "category": "Beauty",
+    "tier": "mid",
+    "followers": 188350,
+    "engagement_rate_pct": 5.05,
+    "ratefluencer_score": 62.6,
+    "campaign_success_prob": 66.1,
+    "authenticity_score": 81.3,
+    "growth_score": 29.6,
+    "best_brand": "GlowLab Beauty",
+    "verdict": "\ud83d\udfe1 Moderate \u2014 fit-dependent",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 15
+  },
+  {
+    "handle": "@hustleharsh",
+    "category": "Gaming",
+    "tier": "nano",
+    "followers": 6477,
+    "engagement_rate_pct": 21.59,
+    "ratefluencer_score": 52.6,
+    "campaign_success_prob": 93.3,
+    "authenticity_score": 37.8,
+    "growth_score": 47.3,
+    "best_brand": "RaidByte Gaming",
+    "verdict": "\u26a0\ufe0f High fake-engagement risk \u2014 verify before partnering",
+    "flags": [
+      "Suspicious engagement spikes detected",
+      "Authenticity below safe threshold"
+    ],
+    "rank": 16
+  },
+  {
+    "handle": "@gamingguru",
+    "category": "Travel",
+    "tier": "mid",
+    "followers": 140711,
+    "engagement_rate_pct": 5.51,
+    "ratefluencer_score": 51.3,
+    "campaign_success_prob": 54.5,
+    "authenticity_score": 66.5,
+    "growth_score": 23.5,
+    "best_brand": "Wander Co",
+    "verdict": "\ud83d\udfe1 Moderate \u2014 fit-dependent",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 17
+  },
+  {
+    "handle": "@finbysara",
+    "category": "Travel",
+    "tier": "micro",
+    "followers": 67026,
+    "engagement_rate_pct": 9.44,
+    "ratefluencer_score": 49.9,
+    "campaign_success_prob": 54.0,
+    "authenticity_score": 57.3,
+    "growth_score": 29.4,
+    "best_brand": "Wander Co",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "Unusually low comment-to-like ratio"
+    ],
+    "rank": 18
+  },
+  {
+    "handle": "@moneymitra",
+    "category": "Beauty",
+    "tier": "nano",
+    "followers": 9135,
+    "engagement_rate_pct": 11.86,
+    "ratefluencer_score": 49.0,
+    "campaign_success_prob": 47.8,
+    "authenticity_score": 61.3,
+    "growth_score": 37.1,
+    "best_brand": "GlowLab Beauty",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 19
+  },
+  {
+    "handle": "@growthgita",
+    "category": "Food",
+    "tier": "nano",
+    "followers": 1076,
+    "engagement_rate_pct": 12.91,
+    "ratefluencer_score": 47.3,
+    "campaign_success_prob": 83.5,
+    "authenticity_score": 39.0,
+    "growth_score": 36.8,
+    "best_brand": "Forkful Foods",
+    "verdict": "\u26a0\ufe0f High fake-engagement risk \u2014 verify before partnering",
+    "flags": [
+      "Unusually low comment-to-like ratio",
+      "Authenticity below safe threshold"
+    ],
+    "rank": 20
+  },
+  {
+    "handle": "@fitfarah",
+    "category": "Education",
+    "tier": "mega",
+    "followers": 4319874,
+    "engagement_rate_pct": 1.97,
+    "ratefluencer_score": 41.3,
+    "campaign_success_prob": 37.2,
+    "authenticity_score": 73.5,
+    "growth_score": 12.3,
+    "best_brand": "MindSpark EdTech",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "Suspicious engagement spikes detected"
+    ],
+    "rank": 21
+  },
+  {
+    "handle": "@quantqasim",
+    "category": "Gaming",
+    "tier": "macro",
+    "followers": 761961,
+    "engagement_rate_pct": 4.81,
+    "ratefluencer_score": 39.1,
+    "campaign_success_prob": 44.6,
+    "authenticity_score": 41.2,
+    "growth_score": 21.3,
+    "best_brand": "RaidByte Gaming",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "Authenticity below safe threshold"
+    ],
+    "rank": 22
+  },
+  {
+    "handle": "@beautybymaya",
+    "category": "Education",
+    "tier": "mid",
+    "followers": 429704,
+    "engagement_rate_pct": 4.59,
+    "ratefluencer_score": 36.0,
+    "campaign_success_prob": 24.9,
+    "authenticity_score": 68.5,
+    "growth_score": 25.9,
+    "best_brand": "MindSpark EdTech",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "No major red flags"
+    ],
+    "rank": 23
+  },
+  {
+    "handle": "@buildwithben",
+    "category": "Gaming",
+    "tier": "mid",
+    "followers": 454096,
+    "engagement_rate_pct": 8.44,
+    "ratefluencer_score": 34.9,
+    "campaign_success_prob": 32.7,
+    "authenticity_score": 46.8,
+    "growth_score": 26.0,
+    "best_brand": "RaidByte Gaming",
+    "verdict": "\ud83d\udd34 Weak \u2014 likely low campaign ROI",
+    "flags": [
+      "Authenticity below safe threshold"
+    ],
+    "rank": 24
+  }
+]
